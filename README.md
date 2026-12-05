@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Raghil Kumar
 
-<!--
-**Raghil-pixel/Raghil-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Your University] student learning web development and Linux.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Skills |
+|------|--------|
+| Systems | Linux, Bash, Git |
+| Web | HTML, CSS |
+| APIs | REST, curl, jq |
+
+## Projects
+
+- [DeveloperPortfolio](https://github.com/Raghil-pixel/DeveloperPortfolio)
